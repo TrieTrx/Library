@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h3>Library</h3>
+    <dialog id="dialog">
+        <form>
+            <div>
+                <label for="book">Book name:</label>
+                <input type="text" id="book" name="book">
+            </div>
+            <div>
+                <label for="author">Author:</label>
+                <input type="text" id="author" name="author">
+            </div>
+            <div>
+                <label for="pages">Pages:</label>
+                <input type="number" id="pages" name="pages">
+            </div>
+            <div>
+                <input type="checkbox" id="status"> Read
+            </div>
+            <button>Submit</button>
+        </form>
+    </dialog>
+    <button id="show-dialog">Add book</button>
+    <div id="shelf">
+        <div class="book">
+            <p>Some book</p>
+            <p>Author: Someone</p>
+            <p>Pages: 69</p>
+            <p>Unread</p>
+            <button>Read</button>
+            <button>Remove</button>
+        </div>
+        <div class="book">
+            <p>Some book</p>
+            <p>Author: Someone</p>
+            <p>Pages: 69</p>
+            <p>Unread</p>
+            <button>Read</button>
+            <button>Remove</button>
+        </div>
+    </div>
+</body>
+</html>

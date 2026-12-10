@@ -1,0 +1,26 @@
+body {
+    display: flex;
+    flex-direction: column;    
+    gap: 20px;
+}
+
+#shelf {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.book {
+    border: 1px solid red;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-content: space-around;
+    gap: 12px;
+}
+form div:not(:has(input[type="checkbox"])) {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: center;
+}
